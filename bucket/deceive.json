@@ -1,5 +1,5 @@
 {
-    "version": "1.14.0",
+    "version": "1.18.0",
     "description": "🎩 Appear offline for the League of Legends client.",
     "homepage": "https://github.com/molenzwiebel/Deceive",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/molenzwiebel/Deceive/releases/download/v1.14.0/Deceive.exe",
-            "hash": "8e51ae8ec954ee023b0d07b3e38d3ee4bd8414c561ab312b892d3a24e4434439"
+            "url": "https://github.com/molenzwiebel/Deceive/releases/download/v1.18.0/Deceive.exe",
+            "hash": "25dc5427affed66aa38ec1d9103ffa1a47256dab4e698bef32543fbf0cf3d2e5"
         }
     },
     "shortcuts": [
