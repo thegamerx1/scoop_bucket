@@ -1,6 +1,6 @@
 {
     "version": "1.7.1",
-    "description": "",
+    "description": "Crack legacy zip encryption with Biham and Kocher's known plaintext attack.",
     "homepage": "https://github.com/kimci86/bkcrack",
     "license": "Unlicense",
     "url": "https://github.com/kimci86/bkcrack/releases/download/v1.7.1/bkcrack-1.7.1-win64.zip",
