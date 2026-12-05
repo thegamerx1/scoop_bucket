@@ -1,6 +1,6 @@
 {
     "version": "2.1.1",
-    "description": "Extract information from password-protected .7z archives.",
+    "description": "Theme manager for 7-Zip.",
     "homepage": "http://www.7ztm.de/",
     "url": "https://raw.githubusercontent.com/thegamerx1/scoop_bucket/master/binaries/7zTM_2.1.1_patched_with_hotfix.7z",
     "shortcuts": [["7zTM.exe", "7zTM (Theme Changer)"]],
