@@ -11,6 +11,6 @@
     "hash": "5c560a9be9b74ebc5a006a808c82813eeb5c7d7dcff5d1c34be4fb1fba562535",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/Alex313031/Thorium-Win-AVX2/releases/download/M$version/BloodHound-win32-x64.zip"
+        "url": "https://github.com/BloodHoundAD/BloodHound/releases/download/v$version/BloodHound-win32-x64.zip"
     }
 }
