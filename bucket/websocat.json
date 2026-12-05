@@ -4,6 +4,7 @@
     "homepage": "https://github.com/vi/websocat",
     "license": "MIT",
     "url": "https://github.com/vi/websocat/releases/download/v1.14.0/websocat.x86_64-pc-windows-gnu.exe#/websocat.exe",
+    "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/vi/websocat/releases/download/v$version/websocat.x86_64-pc-windows-gnu.exe#/websocat.exe"
     },
