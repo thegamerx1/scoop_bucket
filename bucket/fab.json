@@ -10,5 +10,8 @@
     "checkver": {
         "url": "https://www.sordum.org/?s=firewall+app+blocker",
         "regex": "\\(Fab\\) v(?<version>[\\.\\d]+)"
+    },
+    "autoupdate": {
+        "url": "https://www.sordum.org/files/download/firewall-app-blocker/fab.zip"
     }
 }
