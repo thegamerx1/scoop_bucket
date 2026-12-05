@@ -1,18 +1,18 @@
 {
-	"version": "2.9.0",
-	"description": "A censorship circumvention tool to evade detection by authoritarian state adversaries",
-	"license": "GPL-3.0-only",
-	"url": "https://github.com/cbeuw/Cloak/releases/download/v2.9.0/ck-client-windows-amd64-v2.9.0.exe#/cloak.exe",
-	"homepage": "https://github.com/cbeuw/Cloak",
-	"hash": "41efc441493b77db1893e2654d780329ab8faa493d85e3508c66009c6e6e5d46",
-	"bin": [
-		[
-			"cloak.exe",
-			"Cloak"
-		]
-	],
-	"checkver": "github",
-	"autoupdate": {
-		"url": "https://github.com/cbeuw/Cloak/releases/download/v$version/ck-client-windows-amd64-v$version.exe#/cloak.exe"
-	}
+    "version": "2.12.0",
+    "description": "A censorship circumvention tool to evade detection by authoritarian state adversaries",
+    "license": "GPL-3.0-only",
+    "url": "https://github.com/cbeuw/Cloak/releases/download/v2.12.0/ck-client-windows-amd64-v2.12.0.exe#/cloak.exe",
+    "homepage": "https://github.com/cbeuw/Cloak",
+    "hash": "8d9e4fcac54db8d17666b841c310fc35ff4cd2306584cf2aca1bf7901d2c679a",
+    "bin": [
+        [
+            "cloak.exe",
+            "Cloak"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/cbeuw/Cloak/releases/download/v$version/ck-client-windows-amd64-v$version.exe#/cloak.exe"
+    }
 }
