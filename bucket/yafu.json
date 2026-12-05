@@ -1,6 +1,6 @@
 {
     "version": "2.12",
-    "description": "The bloat-free SDR software",
+    "description": "Automated integer factorization",
     "homepage": "https://github.com/bbuhrow/yafu",
     "license": "Unlicense",
     "url": "https://github.com/bbuhrow/yafu/raw/refs/heads/master/yafu-x64-avx2.exe#/yafu.exe",
