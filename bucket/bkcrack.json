@@ -1,15 +1,15 @@
 {
-    "version": "1.7.1",
+    "version": "1.8.1",
     "description": "Crack legacy zip encryption with Biham and Kocher's known plaintext attack.",
     "homepage": "https://github.com/kimci86/bkcrack",
     "license": "Unlicense",
-    "url": "https://github.com/kimci86/bkcrack/releases/download/v1.7.1/bkcrack-1.7.1-win64.zip",
-    "extract_dir": "bkcrack-1.7.1-win64",
+    "url": "https://github.com/kimci86/bkcrack/releases/download/v1.8.1/bkcrack-1.8.1-win64.zip",
+    "extract_dir": "bkcrack-1.8.1-win64",
     "checkver": "github",
     "autoupdate": {
         "extract_dir": "bkcrack-$version-win64",
         "url": "https://github.com/kimci86/bkcrack/releases/download/v$version/bkcrack-$version-win64.zip"
     },
-    "hash": "260551e09fb8dea0a24e849133dcd0c5b18ff11a69ef1f4c00012cbd2255fd2d",
+    "hash": "b35ba316170486e827dd41be2a771db06c75a309e660efc87217418149ca498a",
     "bin": "bkcrack.exe"
 }
